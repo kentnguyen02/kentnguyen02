@@ -52,4 +52,4 @@ Node.js · TypeScript · Python · PowerShell · Next.js · Supabase · Postgres
 - 💼 [LinkedIn](https://www.linkedin.com/in/phuc-nguyen-ai/)
 - 📧 [nguyen.phuc.nguyen.dev@gmail.com](mailto:nguyen.phuc.nguyen.dev@gmail.com)
 
-<sub>Bachelor of Information Technology, UEF HCMC · BSc Cybersecurity, EIU · Vietnamese (native), English (professional)</sub>
+<sub>Bachelor of Information Technology, UEF HCMC · Vietnamese (native), English (professional)</sub>
