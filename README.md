@@ -48,7 +48,7 @@ Node.js · TypeScript · Python · PowerShell · Next.js · Supabase · Postgres
 ## Reach me
 
 - 🐙 GitHub — you're here
-- 🐦 X — [@PNCochinchinese](https://x.com/PNCochinchinese)
+- 🐦 X — [@PNCochinchinese](https://x.com/cloakent)
 - 💼 [LinkedIn](https://www.linkedin.com/in/phuc-nguyen-ai/)
 - 📧 [nguyen.phuc.nguyen.dev@gmail.com](mailto:nguyen.phuc.nguyen.dev@gmail.com)
 
