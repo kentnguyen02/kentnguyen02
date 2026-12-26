@@ -4,19 +4,22 @@
 
 ### I build security and reliability tooling for AI agents.
 
-**Cloak — keep API keys out of AI app config files on Windows. GPL-3.0, shipping now.**
-
 🇻🇳 Vietnam · open to remote & hybrid
 
 </div>
 
-## What I'm working on
+## [Cloak](https://github.com/kentnguyen02/cloaksecret) · Windows beta
 
-**[Cloak](https://github.com/kentnguyen02/cloaksecret)** — an agent that can read your app's configuration can also read any API key stored there. Cloak replaces the key with a `CLOAK_REF_*` reference, points the app at a local proxy, and keeps the real key in an encrypted vault (AES-256-GCM, master key sealed by Windows DPAPI). Ships with a local dashboard, clipboard shield, and an MCP server.
+I built Cloak so my AI tools can call a provider without keeping its API key in their configuration files.
+Supported apps store a reference. A local proxy retrieves the key from an encrypted Vault and adds it to requests for the configured provider.
 
-`npm install -g cloaksecret@beta` · [Windows tests](https://github.com/kentnguyen02/cloaksecret/actions/workflows/test.yml) · [threat model](https://github.com/kentnguyen02/cloaksecret/blob/main/SECURITY.md)
+[Try the simulated Playground](https://cloakkey.pages.dev/#playground) · [Installation](https://cloakkey.pages.dev/) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.kentnguyen02%2Fcloaksecret/versions/latest)
 
-What makes it worth reading: the security model is written down honestly, including what Cloak *cannot* do. It does not protect a compromised PC and it cannot revoke a provider key. Every claim in the README is something you can verify in the repo.
+```powershell
+npm install -g cloaksecret@latest
+```
+
+A working reference can still authorize requests. I document those limits in the [threat model](https://github.com/kentnguyen02/cloaksecret/blob/main/SECURITY.md) and test changes on [Windows](https://github.com/kentnguyen02/cloaksecret/actions/workflows/test.yml).
 
 **Other things I've built**
 
@@ -48,7 +51,7 @@ Node.js · TypeScript · Python · PowerShell · Next.js · Supabase · Postgres
 ## Reach me
 
 - 🐙 GitHub — you're here
-- 🐦 X — [@PNCochinchinese](https://x.com/cloakent)
+- 🐦 X — [@cloakent](https://x.com/cloakent)
 - 💼 [LinkedIn](https://www.linkedin.com/in/phuc-nguyen-ai/)
 - 📧 [nguyen.phuc.nguyen.dev@gmail.com](mailto:nguyen.phuc.nguyen.dev@gmail.com)
 
